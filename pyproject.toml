@@ -1,0 +1,14 @@
+[project]
+name = "agentic-music-test"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mido>=1.3.3",
+    "moderngl",
+    "pillow",
+    "numpy>=2.5.5",
+    "pyloudnorm>=0.2.0",
+    "scipy>=1.18.1",
+    "soundfile>=0.14.0",
+]
