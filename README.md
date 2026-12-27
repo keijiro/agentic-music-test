@@ -10,10 +10,12 @@ Both chose a short motif to hold the medley together. Both wrote their pop
 song about two people caught in the rain. Neither prompt mentioned a motif
 or the weather.
 
+Select a title to open the full track as a 192 kbps MP3. Both J-pop tracks include the vocal guide.
+
 | Brief | Codex · GPT 6.3 Astra | Claude Code · Opus 5.6 |
 | --- | --- | --- |
-| Multi-genre demo | [Night Loop](codex_music/night_loop.py) · 2:46 | [Cryptogram](claude_music/songs/cryptogram/) · 6:47 |
-| J-pop song | [Five More Minutes](codex_music/five_minutes/) · 2:46 | [Passing Shower Step](claude_music/songs/passing_shower/) · 3:53 |
+| Multi-genre demo | [▶ Night Loop](audio/night-loop.mp3?raw=true) · 2:46 · [Score](codex_music/night_loop.py)<br><audio controls preload="none" src="audio/night-loop.mp3"></audio> | [▶ Cryptogram](audio/cryptogram.mp3?raw=true) · 6:47 · [Score](claude_music/songs/cryptogram/)<br><audio controls preload="none" src="audio/cryptogram.mp3"></audio> |
+| J-pop song | [▶ Five More Minutes](audio/five-more-minutes.mp3?raw=true) · 2:46 · [Score](codex_music/five_minutes/)<br><audio controls preload="none" src="audio/five-more-minutes.mp3"></audio> | [▶ Passing Shower Step](audio/passing-shower-step.mp3?raw=true) · 3:53 · [Score](claude_music/songs/passing_shower/)<br><audio controls preload="none" src="audio/passing-shower-step.mp3"></audio> |
 
 The scores are Python programs. You can render all four locally, change a
 voicing or a drum pattern, and render again without an AI account. Both engines use

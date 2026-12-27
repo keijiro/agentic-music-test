@@ -6,10 +6,12 @@
 
 どちらも短いモチーフを繰り返し使って、メドレーに一体感を持たせました。さらに、どちらの J-POP も、雨に降られたふたりの歌になりました。モチーフについても天気についても、プロンプトでは何も指定していません。
 
+曲名をクリックすると、フル尺の MP3（192 kbps）が開きます。歌もの 2 曲はどちらも歌のガイド入りです。
+
 | お題 | Codex · GPT 6.3 Astra | Claude Code · Opus 5.6 |
 | --- | --- | --- |
-| 複数のジャンルをまたぐデモ曲 | [夜行環状線（Night Loop）](codex_music/night_loop.py) · 2:46 | [Cryptogram](claude_music/songs/cryptogram/) · 6:47 |
-| J-POP の歌もの | [あと五分だけ（Five More Minutes）](codex_music/five_minutes/) · 2:46 | [通り雨ステップ（Passing Shower Step）](claude_music/songs/passing_shower/) · 3:53 |
+| 複数のジャンルをまたぐデモ曲 | [▶ 夜行環状線（Night Loop）](audio/night-loop.mp3?raw=true) · 2:46 · [楽譜](codex_music/night_loop.py)<br><audio controls preload="none" src="audio/night-loop.mp3"></audio> | [▶ Cryptogram](audio/cryptogram.mp3?raw=true) · 6:47 · [楽譜](claude_music/songs/cryptogram/)<br><audio controls preload="none" src="audio/cryptogram.mp3"></audio> |
+| J-POP の歌もの | [▶ あと五分だけ（Five More Minutes）](audio/five-more-minutes.mp3?raw=true) · 2:46 · [楽譜](codex_music/five_minutes/)<br><audio controls preload="none" src="audio/five-more-minutes.mp3"></audio> | [▶ 通り雨ステップ（Passing Shower Step）](audio/passing-shower-step.mp3?raw=true) · 3:53 · [楽譜](claude_music/songs/passing_shower/)<br><audio controls preload="none" src="audio/passing-shower-step.mp3"></audio> |
 
 楽譜にあたるのは Python のプログラムです。AI サービスのアカウントがなくても、手元の環境で全 4 曲を音声に書き出せます。コードのボイシングやドラムパターンを変えて、何度でも演奏し直せます。両者のプログラムは Python 環境と SoundFont「GeneralUser GS」を共有し、演奏には FluidSynth を使います。
 
