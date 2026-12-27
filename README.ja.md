@@ -1,4 +1,4 @@
-# Agentic Music Test
+# Experiments in Agentic Music Composition
 
 [English](README.md)
 
