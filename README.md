@@ -10,6 +10,10 @@ Both chose a short motif to hold the medley together. Both wrote their pop
 song about two people caught in the rain. Neither prompt mentioned a motif
 or the weather.
 
+<a href="https://www.youtube.com/watch?v=AhO_cDY7QFY"><img src="images/one-prompt-two-models.png" width="500" alt="Piano roll during the finale of Cryptogram"></a>
+
+**[▶ Watch on YouTube](https://www.youtube.com/watch?v=AhO_cDY7QFY)** · *Night Loop* and *Cryptogram* · 10:15
+
 Select a title to open the full track as a 192 kbps MP3. Both J-pop tracks include the vocal guide.
 
 | Brief | Codex · GPT 6.3 Astra | Claude Code · Opus 5.6 |

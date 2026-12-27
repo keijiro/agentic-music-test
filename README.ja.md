@@ -6,6 +6,10 @@
 
 どちらも短いモチーフを繰り返し使って、メドレーに一体感を持たせました。さらに、どちらの J-POP も、雨に降られたふたりの歌になりました。モチーフについても天気についても、プロンプトでは何も指定していません。
 
+<a href="https://www.youtube.com/watch?v=AhO_cDY7QFY"><img src="images/one-prompt-two-models.png" width="500" alt="「Cryptogram」のフィナーレを演奏中のピアノロール"></a>
+
+**[▶ YouTube で見る](https://www.youtube.com/watch?v=AhO_cDY7QFY)** · 「夜行環状線」と「Cryptogram」 · 10:15
+
 曲名をクリックすると、フル尺の MP3（192 kbps）が開きます。歌もの 2 曲はどちらも歌のガイド入りです。
 
 | お題 | Codex · GPT 6.3 Astra | Claude Code · Opus 5.6 |
